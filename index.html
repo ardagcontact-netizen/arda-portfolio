@@ -19,6 +19,8 @@
             border-radius: 10px;}
   img {width: 300px;}
   figure {text-align: center;}
+  mark {background-color: rgb(5, 5, 91);}
+  .photo-gallery {display: flex;justify-content: center;gap: 20px;flex-wrap: wrap;} <!--This is for the photo gallery at the bottom to make sure that all photos are next to each other and organized-->
 </style> 
 </head> 
 <body> 
@@ -30,7 +32,7 @@
   </div> 
   <div>
     <h1>Places I've Lived In</h1>
-    <p style="text-align: center;">Throughout my life I have lived in many different countries and with each place I learned to see things in a different perspective. Having lived in four different countries, I consider myself a <mark>global citizen</mark>.</p>
+    <p style="text-align: center;">Throughout my life I have lived in many different countries and with each place I learned to see things in a different perspective. Having lived in four different countries, I consider myself a <mark style="color: rgb(255, 255, 255)">global citizen</mark>.</p>
     <ul>  <li><b>Türkiye</b>, Istanbul</li>
       <li> <b>Switzerland</b> , Bern</li>
       <li><b>China</b>, Shanghai</li>
@@ -40,6 +42,11 @@
   <div>
     <h1>My Photography</h1>
     <p style="text-align: center;">I enjoy capturing different moments through sports, travel, and nature photography.</p>
+    <div class="photo-gallery">
+      <figure> <img src="summer.jpg" alt="Miami Summer"> <figcaption style="color: rgb(255, 255, 255);">Photo by Me</figcaption></figure>
+      <figure> <img src="seal.jpg" alt="Miami Seal"> <figcaption style="color: rgb(255, 255, 255);">Photo by Me</figcaption></figure>
+      <figure> <img src="cat.jpg" alt=" Turkish Cat"> <figcaption style="color: rgb(255, 255, 255);">Photo by Me</figcaption></figure>
+    </div>
   </div>
   </body> 
  </html>
